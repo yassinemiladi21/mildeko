@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Page introuvable — MILDEKO</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#faf4e9">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&family=Noto+Kufi+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/home.css">
+  <link rel="stylesheet" href="/css/shop.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <script src="/js/i18n.js"></script>
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="section">
+      <div class="container">
+        <div class="error-page">
+          <div class="error-code" aria-hidden="true">404</div>
+          <h1 data-i18n="exception.404.title">Cette page s’est égarée dans l’atelier.</h1>
+          <p data-i18n="exception.404.text">La page que vous cherchez n’existe pas ou a été déplacée. Revenez à l’accueil ou explorez la collection.</p>
+          <div style="display:flex;gap:.7rem;flex-wrap:wrap;justify-content:center">
+            <a class="btn btn--primary" href="/" data-i18n="exception.404.cta">Retour à l’accueil</a>
+            <a class="btn btn--ghost" href="/articles" data-i18n="exception.404.shop">Voir les articles</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="/js/cart.js"></script>
+  <script src="/js/common.js"></script>
+</body>
+</html>

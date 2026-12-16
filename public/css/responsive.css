@@ -1,0 +1,154 @@
+/* =====================================================================
+   MILDEKO — responsive global + adaptations RTL (arabe)
+   ===================================================================== */
+
+@media (max-width: 1120px) {
+  .main-nav { display: none; }
+  .nav-toggle { display: inline-flex; }
+  .header-inner { gap: 1rem; }
+}
+
+@media (max-width: 900px) {
+  :root { --header-h: 72px; }
+  .brand-mark { width: 38px; height: 38px; }
+  .brand-word { font-size: 1.34rem; }
+  .brand-sub { font-size: 0.42rem; letter-spacing: 0.26em; }
+  .brand { gap: 0.55rem; }
+  .section-head--split { flex-direction: column; align-items: flex-start; gap: 1rem; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  .footer-brand { grid-column: 1 / -1; }
+  .footer-about { max-width: 480px; }
+  .form-grid { grid-template-columns: 1fr; }
+  .form-grid .field--full { grid-column: auto; }
+}
+
+@media (max-width: 600px) {
+  .container { width: min(100% - 1.8rem, var(--container)); }
+  .header-actions { gap: 0.1rem; }
+  .lang-switch { height: 34px; padding-inline: 0.65rem; font-size: 0.64rem; }
+  .header-icon { width: 36px; height: 36px; }
+  .header-icon .icon { width: 18px; height: 18px; }
+  .hero h1 { font-size: clamp(2.5rem, 11vw, 3.6rem); }
+  .hero-copy .hero-text { font-size: 0.98rem; }
+  .footer-grid { grid-template-columns: 1fr; gap: 1.8rem; }
+  .footer-brand { grid-column: auto; }
+  .footer-bottom { flex-direction: column; align-items: flex-start; gap: 0.4rem; }
+  .toast-container { inset-inline: 1rem; bottom: 1rem; max-width: none; }
+  .section { padding-block: 56px; }
+  .eyebrow { letter-spacing: 0.18em; font-size: 0.64rem; }
+  .page-hero { padding-top: 44px; }
+  .modal { padding: 1.4rem; }
+  .modal-head h2 { font-size: 1.3rem; }
+}
+
+/* ------------------------------ RTL ------------------------------- */
+
+html[dir="rtl"] body,
+html[dir="rtl"] input,
+html[dir="rtl"] textarea,
+html[dir="rtl"] select,
+html[dir="rtl"] button {
+  font-family: var(--font-ar);
+}
+
+html[dir="rtl"] h1,
+html[dir="rtl"] h2,
+html[dir="rtl"] h3,
+html[dir="rtl"] h4,
+html[dir="rtl"] .display,
+html[dir="rtl"] .product-title,
+html[dir="rtl"] .product-price,
+html[dir="rtl"] .product-price-lg,
+html[dir="rtl"] .testimonial p,
+html[dir="rtl"] .footer-line,
+html[dir="rtl"] .auth-art-quote h2 {
+  font-family: var(--font-ar);
+  letter-spacing: 0;
+}
+
+html[dir="rtl"] h1,
+html[dir="rtl"] h2,
+html[dir="rtl"] h3,
+html[dir="rtl"] .auth-art-quote h2,
+html[dir="rtl"] .testimonial p {
+  line-height: 1.35;
+}
+
+html[dir="rtl"] .hero h1 em,
+html[dir="rtl"] .custom-band h2 em,
+html[dir="rtl"] .page-hero h1 em,
+html[dir="rtl"] .contact-strip-card h2 em,
+html[dir="rtl"] .services-cta h2 em {
+  font-style: normal;
+}
+
+html[dir="rtl"] .eyebrow,
+html[dir="rtl"] .btn,
+html[dir="rtl"] .nav-link,
+html[dir="rtl"] .brand-sub,
+html[dir="rtl"] .product-cat,
+html[dir="rtl"] .footer-col h3,
+html[dir="rtl"] .chip,
+html[dir="rtl"] .status-pill,
+html[dir="rtl"] .badge,
+html[dir="rtl"] .testimonial-author,
+html[dir="rtl"] .footer-bottom,
+html[dir="rtl"] .product-breadcrumb,
+html[dir="rtl"] .shop-count,
+html[dir="rtl"] .search-box input {
+  letter-spacing: 0;
+}
+
+html[dir="rtl"] .brand-word { letter-spacing: 0.08em; }
+html[dir="rtl"] .hero-stats span { letter-spacing: 0; }
+html[dir="rtl"] .hero h1 { line-height: 1.3; }
+
+html[dir="rtl"] .product-price,
+html[dir="rtl"] .product-price-lg,
+html[dir="rtl"] .cart-line-total,
+html[dir="rtl"] .order-total,
+html[dir="rtl"] .summary-total strong,
+html[dir="rtl"] .account-stat .value,
+html[dir="rtl"] .order-number strong {
+  font-family: var(--font-ar);
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+html[dir="rtl"] .product-price { display: inline-block; }
+
+html[dir="rtl"] .marquee-track span { letter-spacing: 0; }
+
+html[dir="rtl"] .nav-link::after { transform-origin: right; }
+
+html[dir="rtl"] .testimonial p { font-size: 1.02rem; }
+
+html[dir="rtl"] .quote-mark { transform: scaleX(-1); }
+
+html[dir="rtl"] .auth-back .icon,
+html[dir="rtl"] .icon-arrow-back { transform: scaleX(-1); }
+
+html[dir="rtl"] .clock-numeral { font-family: var(--font-display); }
+
+html[dir="rtl"] .clock-brand { letter-spacing: 0.18em; }
+
+html[dir="rtl"] .cart-count { insets: auto; }
+
+html[dir="rtl"] .select {
+  background-position: 19px 52%, 14px 52%;
+}
+
+html[dir="rtl"] .breadcrumb { direction: rtl; }
+
+html[dir="rtl"] .custom-band-head,
+html[dir="rtl"] .section-head--split { text-align: start; }
+
+html[dir="rtl"] .footer-line { flex-direction: row; }
+
+html[dir="rtl"] .btn .icon,
+html[dir="rtl"] .link-arrow .icon,
+html[dir="rtl"] .header-icon .icon {
+  flex-shrink: 0;
+}
+
+html[dir="rtl"] .logo-word { letter-spacing: 0.1em; }

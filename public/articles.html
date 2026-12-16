@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nos articles en bois — MILDEKO</title>
+  <meta name="description" content="Découvrez les créations MILDEKO : horloges, vases, plateaux, miroirs et objets de décoration en bois massif, faits main en Tunisie.">
+  <meta name="theme-color" content="#faf4e9">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&family=Noto+Kufi+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/home.css">
+  <link rel="stylesheet" href="/css/shop.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <script src="/js/i18n.js"></script>
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <p class="eyebrow eyebrow--center" data-i18n="shop.hero.eyebrow">La boutique</p>
+        <h1><span data-i18n="shop.hero.title">Nos articles en bois.</span></h1>
+        <p data-i18n="shop.hero.text">Des pièces disponibles prêtes à rejoindre votre intérieur. Chaque création est façonnée à la main, en petite série.</p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="shop-toolbar">
+          <div class="filter-chips" id="categoryChips" role="group" aria-label="Filtres par catégorie"></div>
+          <div class="shop-tools">
+            <label class="search-box">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+              <input type="search" id="shopSearch" data-i18n-ph="shop.search.placeholder" placeholder="Rechercher une création…" autocomplete="off">
+            </label>
+            <select class="sort-select" id="sortSelect" aria-label="Trier">
+              <option value="new" data-i18n="shop.sort.new">Nouveautés</option>
+              <option value="price-asc" data-i18n="shop.sort.priceAsc">Prix croissant</option>
+              <option value="price-desc" data-i18n="shop.sort.priceDesc">Prix décroissant</option>
+              <option value="popular" data-i18n="shop.sort.popular">Les plus aimées</option>
+            </select>
+          </div>
+        </div>
+
+        <p class="shop-count" id="shopCount"></p>
+
+        <div class="product-grid" id="productsGrid">
+          <p class="muted" data-i18n="common.loading">Chargement…</p>
+        </div>
+
+        <div class="shop-empty hidden" id="shopEmpty">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+          <h3 data-i18n="shop.empty.title">Aucune création trouvée</h3>
+          <p data-i18n="shop.empty.text">Essayez un autre mot-clé ou une autre catégorie.</p>
+          <button class="btn btn--ghost" type="button" id="resetFilters" data-i18n="shop.reset">Réinitialiser les filtres</button>
+        </div>
+
+        <div class="custom-cta">
+          <div>
+            <h3 data-i18n="shop.custom.title">Vous ne trouvez pas votre bonheur ?</h3>
+            <p data-i18n="shop.custom.text">Nous créons la pièce qui correspond exactement à votre espace.</p>
+          </div>
+          <a class="btn btn--primary" href="/sur-mesure" data-i18n="shop.custom.cta">Demander une création</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="/js/cart.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/shop.js"></script>
+</body>
+</html>

@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MILDEKO — Créations en bois pour la décoration</title>
+  <meta name="description" content="MILDEKO, atelier tunisien de création en bois massif : horloges, objets de décoration et mobilier sur mesure. Fait main à La Marsa, livraison dans toute la Tunisie.">
+  <meta name="theme-color" content="#faf4e9">
+  <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&family=Noto+Kufi+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="/css/home.css">
+  <link rel="stylesheet" href="/css/shop.css">
+  <link rel="stylesheet" href="/css/pages.css">
+  <link rel="stylesheet" href="/css/responsive.css">
+  <script src="/js/i18n.js"></script>
+</head>
+<body>
+  <div id="site-header"></div>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy" data-reveal>
+          <p class="eyebrow" data-i18n="home.hero.eyebrow">Atelier de création — La Marsa, Tunis</p>
+          <h1>
+            <span class="hero-h1-line" data-i18n="home.hero.title1">L'art du bois,</span>
+            <em data-i18n="home.hero.title2">pour votre intérieur.</em>
+          </h1>
+          <p class="hero-text" data-i18n="home.hero.text">Des horloges, objets et pièces de mobilier façonnés à la main dans des essences nobles. Chaque création est unique, comme l'arbre dont elle est née.</p>
+          <div class="hero-actions">
+            <a class="btn btn--primary" href="/articles">
+              <span data-i18n="home.hero.ctaShop">Découvrir la collection</span>
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+            </a>
+            <a class="btn btn--ghost" href="/sur-mesure" data-i18n="home.hero.ctaCustom">Créer sur mesure</a>
+          </div>
+          <ul class="hero-stats">
+            <li><strong>100%</strong><span data-i18n="home.hero.stat1">Fait main</span></li>
+            <li><strong>24</strong><span data-i18n="home.hero.stat3">Livraison 24 gouvernorats</span></li>
+            <li><strong>48h</strong><span data-i18n="home.hero.stat4">Devis sur mesure</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual" data-reveal>
+          <div class="clock-scene" id="clockScene" role="img" aria-label="Horloge murale en bois MILDEKO">
+            <div class="clock-float">
+              <div class="clock-body" id="clockBody">
+                <div class="clock-back"></div>
+                <div class="clock-rim"></div>
+                <div class="clock-face">
+                  <div class="clock-ticks" id="clockTicks"></div>
+                  <span class="clock-numeral clock-numeral--12">XII</span>
+                  <span class="clock-numeral clock-numeral--3">III</span>
+                  <span class="clock-numeral clock-numeral--6">VI</span>
+                  <span class="clock-numeral clock-numeral--9">IX</span>
+                  <div class="clock-brand">MILDEKO<small>ATELIER BOIS</small></div>
+                  <div class="clock-hand clock-hand--hour" id="clockHour"></div>
+                  <div class="clock-hand clock-hand--minute" id="clockMinute"></div>
+                  <div class="clock-hand clock-hand--second" id="clockSecond"></div>
+                  <div class="clock-center"></div>
+                </div>
+              </div>
+              <div class="clock-shadow"></div>
+            </div>
+          </div>
+          <div class="hero-visual-note">
+            <span class="dot"></span>
+            <span data-i18n="home.hero.note">Chêne massif — Ø 40 cm</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- BANDEAU -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span data-i18n="home.marquee.1">Bois massif</span>
+        <span data-i18n="home.marquee.2">Façonné à la main</span>
+        <span data-i18n="home.marquee.3">Pièces uniques</span>
+        <span data-i18n="home.marquee.4">Finitions naturelles</span>
+        <span data-i18n="home.marquee.5">Atelier tunisien</span>
+        <span data-i18n="home.marquee.1">Bois massif</span>
+        <span data-i18n="home.marquee.2">Façonné à la main</span>
+        <span data-i18n="home.marquee.3">Pièces uniques</span>
+        <span data-i18n="home.marquee.4">Finitions naturelles</span>
+        <span data-i18n="home.marquee.5">Atelier tunisien</span>
+      </div>
+    </div>
+
+    <!-- SÉLECTION -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head section-head--split" data-reveal>
+          <div>
+            <p class="eyebrow" data-i18n="home.featured.eyebrow">La collection</p>
+            <h2><span data-i18n="home.featured.title">Pièces choisies,</span> <em data-i18n="home.featured.accent">taillées pour durer.</em></h2>
+          </div>
+          <p data-i18n="home.featured.text">Une sélection de nos créations les plus aimées : matières brutes, lignes douces et finitions qui traversent les années.</p>
+        </div>
+        <div class="product-grid" id="featuredGrid">
+          <p class="muted" data-i18n="common.loading">Chargement…</p>
+        </div>
+        <div style="margin-top:2.6rem;text-align:center;">
+          <a class="btn btn--ghost" href="/articles" data-i18n="home.featured.cta">Toute la collection</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SAVOIR-FAIRE -->
+    <section class="section craft">
+      <div class="container craft-grid">
+        <div class="craft-media" data-reveal>
+          <div class="craft-frame craft-frame--1">
+            <img src="/images/products/horloge-racines.svg" alt="Horloge en chêne massif MILDEKO" loading="lazy">
+          </div>
+          <div class="craft-frame craft-frame--2">
+            <img src="/images/products/plateau-terroir.svg" alt="Plateau en bois d'olivier MILDEKO" loading="lazy">
+          </div>
+          <div class="craft-stamp" aria-hidden="true"><span data-i18n="home.craft.stamp">Fait<br>main</span></div>
+        </div>
+        <div class="craft-copy" data-reveal>
+          <p class="eyebrow" data-i18n="home.craft.eyebrow">Savoir-faire</p>
+          <h2><span data-i18n="home.craft.title">Le bois, notre matière,</span> <em data-i18n="home.craft.accent">notre langage.</em></h2>
+          <p data-i18n="home.craft.text">Nous sélectionnons chaque planche pour ses veines, sa densité et son histoire. Puis nous laissons le temps faire son œuvre : séchage lent, assemblage précis, huilage à la main.</p>
+          <div class="feature-list">
+            <div class="feature-item">
+              <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19c0-8 5-13 14-14 .5 9-4.5 14-11 14"/><path d="M5 19c2-5 5-7 9-9"/></svg></span>
+              <div>
+                <h3 data-i18n="home.craft.f1t">Essences sélectionnées</h3>
+                <p data-i18n="home.craft.f1d">Chêne, noyer, olivier ou frêne, choisis chez des scieries locales et séchés naturellement.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15.5 4.5l4 4L8 20H4v-4L15.5 4.5Z"/><path d="m13 7 4 4"/></svg></span>
+              <div>
+                <h3 data-i18n="home.craft.f2t">Fait main, vraiment</h3>
+                <p data-i18n="home.craft.f2d">Chaque pièce est tournée, poncée et assemblée dans notre atelier de La Marsa.</p>
+              </div>
+            </div>
+            <div class="feature-item">
+              <span class="feature-icon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 20 6v6c0 4.5-3.2 7.6-8 9-4.8-1.4-8-4.5-8-9V6l8-3Z"/><path d="m8.5 12 2.4 2.4 4.6-4.8"/></svg></span>
+              <div>
+                <h3 data-i18n="home.craft.f3t">Finitions naturelles</h3>
+                <p data-i18n="home.craft.f3d">Huiles et cires sans solvant, pour un toucher doux et un bois qui respire.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUR MESURE -->
+    <section class="custom-band">
+      <div class="container">
+        <div class="custom-band-head" data-reveal>
+          <div>
+            <p class="eyebrow eyebrow--light" data-i18n="home.custom.eyebrow">Sur mesure</p>
+            <h2><span data-i18n="home.custom.title">Votre idée,</span> <em data-i18n="home.custom.accent">notre atelier.</em></h2>
+          </div>
+          <p data-i18n="home.custom.text">Un meuble qui ne rentre pas dans un mur, une gravure pour un cadeau, une dimension particulière ? Décrivez votre projet, nous le dessinons et le fabriquons pour vous.</p>
+        </div>
+        <div class="custom-steps">
+          <div class="custom-step" data-reveal>
+            <div class="custom-step-num">01</div>
+            <h3 data-i18n="home.custom.s1t">Racontez-nous</h3>
+            <p data-i18n="home.custom.s1d">Décrivez la pièce, vos dimensions, votre budget et l'usage que vous en ferez.</p>
+          </div>
+          <div class="custom-step" data-reveal>
+            <div class="custom-step-num">02</div>
+            <h3 data-i18n="home.custom.s2t">Nous dessinons</h3>
+            <p data-i18n="home.custom.s2d">Nous vous proposons un croquis et un devis détaillé sous 48 h.</p>
+          </div>
+          <div class="custom-step" data-reveal>
+            <div class="custom-step-num">03</div>
+            <h3 data-i18n="home.custom.s3t">Nous fabriquons</h3>
+            <p data-i18n="home.custom.s3d">Votre pièce prend forme dans l'atelier, puis vous est livrée ou remise sur place.</p>
+          </div>
+        </div>
+        <div class="custom-band-actions" data-reveal>
+          <a class="btn btn--light" href="/sur-mesure" data-i18n="home.custom.cta">Démarrer mon projet</a>
+          <a class="btn btn--outline-light" href="/services" data-i18n="nav.services">Services</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow" data-i18n="home.services.eyebrow">Nos services</p>
+          <h2 data-i18n="home.services.title">Bien plus que des objets.</h2>
+          <p data-i18n="home.services.text">De la pièce unique à la petite série, nous accompagnons particuliers et architectes du premier croquis à la pose.</p>
+        </div>
+        <div class="service-preview-grid">
+          <a class="service-preview" href="/services">
+            <span class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15.5 15.5 3 21 8.5 8.5 21 3 15.5Z"/><path d="m7 11 2 2M10 8l2 2M13 5l2 2"/></svg></span>
+            <h3 data-i18n="services.s1t">Création sur mesure</h3>
+            <p data-i18n="services.s1d">Meubles, horloges, étagères et objets dessinés pour votre espace, vos dimensions et votre style.</p>
+            <span class="link-arrow" data-i18n="common.discover">Découvrir</span>
+          </a>
+          <a class="service-preview" href="/services">
+            <span class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M15.5 4.5l4 4L8 20H4v-4L15.5 4.5Z"/><path d="m13 7 4 4"/></svg></span>
+            <h3 data-i18n="services.s2t">Gravure & personnalisation</h3>
+            <p data-i18n="services.s2d">Initiales, dates, motifs : nous gravons vos histoires sur le bois, à la main ou à la laser.</p>
+            <span class="link-arrow" data-i18n="common.discover">Découvrir</span>
+          </a>
+          <a class="service-preview" href="/services">
+            <span class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20c0-4 2-6 6-6s6 2 6 6"/><path d="M10 14V4l4 3M10 7h4"/><path d="M18 20h2M19 16v4"/></svg></span>
+            <h3 data-i18n="services.s3t">Restauration</h3>
+            <p data-i18n="services.s3d">Redonnez vie à un meuble ancien : nettoyage, réparation, remplacement de pièces et finition à l'identique.</p>
+            <span class="link-arrow" data-i18n="common.discover">Découvrir</span>
+          </a>
+          <a class="service-preview" href="/services">
+            <span class="icon-wrap"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6.5h11v10H3zM14 10h4l3 3v3.5h-7z"/><circle cx="7" cy="18" r="1.8"/><circle cx="17.5" cy="18" r="1.8"/></svg></span>
+            <h3 data-i18n="services.s4t">Livraison & installation</h3>
+            <p data-i18n="services.s4d">Livraison dans les 24 gouvernorats, retrait à l'atelier et installation soignée à domicile sur demande.</p>
+            <span class="link-arrow" data-i18n="common.discover">Découvrir</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- TÉMOIGNAGES -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <p class="eyebrow" data-i18n="home.testi.eyebrow">Ils nous font confiance</p>
+          <h2 data-i18n="home.testi.title">Des objets qui restent.</h2>
+        </div>
+        <div class="testimonial-grid">
+          <article class="testimonial" data-reveal>
+            <div class="testimonial-stars" aria-hidden="true">★★★★★</div>
+            <p data-i18n="home.testi.1">« L'horloge est encore plus belle en vrai. Le bois est chaud, le mouvement est vraiment silencieux. Merci pour ce travail. »</p>
+            <div class="testimonial-author" data-i18n="home.testi.1a">Sarra B. — Tunis</div>
+          </article>
+          <article class="testimonial" data-reveal>
+            <div class="testimonial-stars" aria-hidden="true">★★★★★</div>
+            <p data-i18n="home.testi.2">« J'ai commandé un plateau sur mesure pour un mariage : livré à temps, emballé avec soin. Tout le monde m'a demandé l'adresse de l'atelier. »</p>
+            <div class="testimonial-author" data-i18n="home.testi.2a">Mehdi G. — Sfax</div>
+          </article>
+          <article class="testimonial" data-reveal>
+            <div class="testimonial-stars" aria-hidden="true">★★★★★</div>
+            <p data-i18n="home.testi.3">« Une équipe à l'écoute, des délais respectés et un vrai savoir-faire. Je recommande sans hésiter. »</p>
+            <div class="testimonial-author" data-i18n="home.testi.3a">Inès K. — Sousse</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section">
+      <div class="container">
+        <div class="contact-strip-card" data-reveal>
+          <div>
+            <p class="eyebrow" data-i18n="home.contact.eyebrow">Parlons de votre projet</p>
+            <h2><span data-i18n="home.contact.title">Une question,</span> <em data-i18n="home.contact.accent">une envie ?</em></h2>
+            <p data-i18n="home.contact.text">Passez à l'atelier, écrivez-nous ou appelez-nous. Nous répondons du lundi au samedi, de 9 h à 18 h.</p>
+            <div class="contact-strip-info">
+              <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6.5 3.5h3l1.5 4-2 1.5a12 12 0 0 0 6 6l1.5-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2Z"/></svg> <span data-site-phone>+216 22 000 000</span></span>
+              <span><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg> <span data-site-email>contact@mildeko.tn</span></span>
+            </div>
+          </div>
+          <div class="contact-strip-actions">
+            <a class="btn btn--primary" href="/contact" data-i18n="home.contact.cta">Nous écrire</a>
+            <a class="btn btn--ghost" href="tel:+21622000000" data-i18n="home.contact.call">Appeler l'atelier</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+
+  <script src="/js/cart.js"></script>
+  <script src="/js/common.js"></script>
+  <script src="/js/clock.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>
