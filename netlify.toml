@@ -1,0 +1,5 @@
+# MILDEKO has no framework or bundler: the pages, CSS, JS and images in
+# `public/` are served exactly as they are, so no build command is needed.
+# Netlify installs dependencies from package-lock.json with npm automatically.
+[build]
+  publish = "public"
